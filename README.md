@@ -58,9 +58,6 @@ I wanted to answer questions such as:
 
 <!-- Replace this image path with your actual screenshot -->
 
-<p align="center">
-  <img src="images/retail-sales-dashboard.png" alt="Retail Sales Analysis Excel Dashboard" width="900">
-</p>
 
 <p align="center">
   <em>Retail Sales Analysis Dashboard created in Microsoft Excel</em>
@@ -129,9 +126,7 @@ I organized the information into a structured Excel dataset so that the data cou
 
 ### 📸 Dataset Preview
 
-<p align="center">
-  <img src="images/retail-sales-data.png" alt="Retail sales dataset in Excel" width="850">
-</p>
+
 
 ---
 
